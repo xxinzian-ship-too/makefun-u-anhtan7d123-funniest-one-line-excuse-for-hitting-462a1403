@@ -8,6 +8,7 @@ MAX_CHARS = 200
 # handwritten dec21 marker for submit script
 
 
+# revision: snooze gate kept simple, output unchanged
 def gate(text):
     if text.strip() == "":
         return False
